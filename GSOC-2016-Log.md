@@ -7,9 +7,12 @@
 
 * Rebased branches `comments` and `issue_2` to HEAD of new master.
 * WIP: Extending `Output` class to handle adaptive line breaking. It would be nice to have long declarations of functions broken to multiple lines. E.g:
-
+```C
     CINDEX_LINKAGE CXIndex clang_createIndex(int excludeDeclarationsFromPCH, int displayDiagnostics);
-
+```
+should translate to:
+```D
     CXIndex clang_createIndex(
         int excludeDeclarationsFromPCH, 
         int displayDiagnostics);
+```
