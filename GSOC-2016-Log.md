@@ -1,7 +1,13 @@
-**May 29**
 
-* Finished implementing translation of comments.
-* Pull request with translating preprocessor constants was merged to main repository.
+**May 31**
+
+* Sent final version of line breaking code to review.
+* Cleaned up commits (rebased some stuff).
+* Researched what can be done with translating macros.
+    + Checked the output of libclang `tokenize` function on macrodefinition (it seems promising).
+    + Looked through different libraries what pre-processor constructs are common in them.
+    + Sometimes they seem easy to translate (like in libclang).
+    + Sometimes the situation is very complicated (like in libpng).
 
 **May 30**
 
@@ -17,12 +23,7 @@ should translate to:
         int displayDiagnostics);
 ```
 
-**May 31**
+**May 29**
 
-* Sent final version of line breaking code to review.
-* Cleaned up commits (rebased some stuff).
-* Researched what can be done with translating macros.
-    + Checked the output of libclang `tokenize` function on macrodefinition (it seems promising).
-    + Looked through different libraries what pre-processor constructs are common in them.
-    + Sometimes they seem easy to translate (like in libclang).
-    + Sometimes the situation is very complicated (like in libpng).
+* Finished implementing translation of comments.
+* Pull request with translating preprocessor constants was merged to main repository.
