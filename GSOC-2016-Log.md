@@ -1,3 +1,7 @@
+**Jun 01**
+
+* Sent pull request to dstack with changes required to fix #59.
+* Started implementing macro-definition parser.
 
 **May 31**
 
