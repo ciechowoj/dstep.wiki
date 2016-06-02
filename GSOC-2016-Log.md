@@ -1,3 +1,9 @@
+
+**Jun 02**
+
+* Implemented initial implementation of parser for macro expressions.
+* Is seems promising, however I'm wondering what is the best way to handle '#' and '##' operators (especially '##' is troublesome).
+
 **Jun 01**
 
 * Sent pull request to dstack with changes required to fix #59.
