@@ -1,7 +1,65 @@
+**Jun 05**
+* Developed a define directive parser/translator. DStep now translates such a code:
+
+```C
+#define CINDEX_VERSION_MAJOR 0
+#define CINDEX_VERSION_MINOR 34
+
+#define CINDEX_VERSION_ENCODE(major, minor) ( \
+      ((major) * 10000)                       \
+    + ((minor) *     1))
+
+#define CINDEX_VERSION CINDEX_VERSION_ENCODE( \
+    CINDEX_VERSION_MAJOR,                     \
+    CINDEX_VERSION_MINOR )
+
+#define CINDEX_VERSION_STRINGIZE_(major, minor)   \
+    #major"."#minor
+#define CINDEX_VERSION_STRINGIZE(major, minor)    \
+    CINDEX_VERSION_STRINGIZE_(major, minor)
+
+#define CINDEX_VERSION_STRING CINDEX_VERSION_STRINGIZE( \
+    CINDEX_VERSION_MAJOR,                               \
+    CINDEX_VERSION_MINOR)
+```
+
+to
+
+```D
+enum CINDEX_VERSION_MAJOR = 0;
+enum CINDEX_VERSION_MINOR = 34;
+
+int CINDEX_VERSION_ENCODE(int major, int minor)
+{
+    return (((major) * 10000) + ((minor) * 1));
+}
+
+enum CINDEX_VERSION = CINDEX_VERSION_ENCODE(CINDEX_VERSION_MAJOR, CINDEX_VERSION_MINOR);
+
+string CINDEX_VERSION_STRINGIZE_(T)(in T major, in T minor)
+{
+    import std.conv;
+
+    return to!string(major) ~ "." ~ to!string(minor);
+}
+
+T CINDEX_VERSION_STRINGIZE(T)(in T major, in T minor)
+{
+    return CINDEX_VERSION_STRINGIZE_(major, minor);
+}
+
+enum CINDEX_VERSION_STRING = CINDEX_VERSION_STRINGIZE(CINDEX_VERSION_MAJOR, CINDEX_VERSION_MINOR);
+```
+
+**Jun 04**
+* Nothing here :P
+
+**Jun 03**
+* Added modification for line breaking code, now functions are broken only if they was broken in original file.
 
 **Jun 02**
 
-* Implemented initial implementation of parser for macro expressions.
+* Implemented scaffolding of parser for macro expressions.
 * Is seems promising, however I'm wondering what is the best way to handle '#' and '##' operators (especially '##' is troublesome).
 
 **Jun 01**
