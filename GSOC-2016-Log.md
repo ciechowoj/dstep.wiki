@@ -1,3 +1,6 @@
+**Jun 06**
+* Extended macrodefinition translator to handle more binary operators, ternary operator and correctly handle casting to basic types.
+
 **Jun 05**
 * Developed a define directive parser/translator. DStep now translates such a code:
 
