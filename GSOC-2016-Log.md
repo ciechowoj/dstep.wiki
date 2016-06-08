@@ -1,3 +1,10 @@
+**Jun 08**
+* Created PR with macro-definition translator.
+* Created PR with `--package` switch.
+
+**Jun 07**
+* Did some research how to handle packages and modules.
+
 **Jun 06**
 * Extended macrodefinition translator to handle more binary operators, ternary operator and correctly handle casting to basic types.
 
