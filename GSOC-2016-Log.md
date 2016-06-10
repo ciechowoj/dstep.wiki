@@ -67,7 +67,7 @@ T CINDEX_VERSION_STRINGIZE(T)(in T major, in T minor)
 enum CINDEX_VERSION_STRING = CINDEX_VERSION_STRINGIZE(CINDEX_VERSION_MAJOR, CINDEX_VERSION_MINOR);
 ```
 
-Changed are in branch `defines`.
+Changes are in the branch `defines`.
 
 **Jun 04**
 * Nothing here :P
