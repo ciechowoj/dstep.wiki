@@ -1,3 +1,7 @@
+**Jun 11**
+* Improved translation of includes, however I need to add tests for that, which is not so simple, as there are some issues with getting output from multiple files it have to be fixed first. 
+* If all changes so far are merged together, dstep should correctly translate clang bindings.
+
 **Jun 10**
 * Nothing here, unfortunately :( .
 
