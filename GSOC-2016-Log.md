@@ -1,3 +1,10 @@
+**Jun 14**
+* Improved translation of functional macros (member access operators, postincrement, index operator).
+* Started working on improved translation of casts inside macros (the type names need to be known beforehand).
+
+**Jun 13**
+* Nothing here.
+
 **Jun 12**
 * Fixed unit tests issue (from yesterday).
 
