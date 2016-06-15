@@ -1,5 +1,9 @@
+**Jun 15**
+* Implemented some translation of type dependent macros (e.g. macros that has type names in them).
+* Fixed bug with parsing argument list of macro (there cannot be a space between macro name an a param from parameter list).
+
 **Jun 14**
-* Improved translation of functional macros (member access operators, postincrement, index operator).
+* Improved translation of functional macros (member access operators, post-increment, index operator).
 * Started working on improved translation of casts inside macros (the type names need to be known beforehand).
 
 **Jun 13**
