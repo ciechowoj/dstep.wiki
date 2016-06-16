@@ -1,6 +1,12 @@
+**Jun 16**
+* Fixed the rest of issues with `comments` PR.
+* Comments support is in mainline : ).
+* Rebased other branches to the new master.
+
 **Jun 15**
 * Implemented some translation of type dependent macros (e.g. macros that has type names in them).
 * Fixed bug with parsing argument list of macro (there cannot be a space between macro name an a param from parameter list).
+* Fixed most of the issues from review of `comments` PR.
 
 **Jun 14**
 * Improved translation of functional macros (member access operators, post-increment, index operator).
