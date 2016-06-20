@@ -1,3 +1,15 @@
+**Jun 20**
+* Improved handling of functional macro translation.
+
+**Jun 19**
+* Nothing here.
+
+**Jun 18**
+* Nothing here.
+
+**Jun 17**
+* Created new repository `dstep-test` aimed to contains some open-source libraries to conduct the tests of dstep on them.
+
 **Jun 16**
 * Fixed the rest of issues with `comments` PR.
 * Comments support is in mainline : ).
