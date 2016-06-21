@@ -1,3 +1,7 @@
+**Jun 21**
+* Fixed an error with translation of anonymous structures.
+* Added script for running tests to `dstep-tests`, some libraries do not want to easily compile : /.
+
 **Jun 20**
 * Improved handling of functional macro translation.
 
