@@ -1,3 +1,14 @@
+**Jun 24**
+* Working on improving enum translation (there is the issue on github).
+* All the tests in `dstep-tests` works (that doesn't mean correctly), I'll upload them soon.
+* Fixes small problem with comments (found thanks to `dstep-tests`).
+
+**Jun 23**
+* Nothing here.
+
+**Jun 22**
+* Nothing here.
+
 **Jun 21**
 * Fixed an error with translation of anonymous structures.
 * Added script for running tests to `dstep-tests`, some libraries do not want to easily compile : /.
