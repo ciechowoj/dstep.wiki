@@ -1,3 +1,6 @@
+**Jun 25**
+* Fixed issue #29.
+
 **Jun 24**
 * Working on improving enum translation (there is the issue on github).
 * All the tests in `dstep-tests` works (that doesn't mean correctly), I'll upload them soon.
