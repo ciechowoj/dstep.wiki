@@ -1,3 +1,6 @@
+**Jun 27**
+* Fixed #10 and #46 . Hope, there won't be problems with review of those.
+
 **Jun 26**
 * Fixed few issues.
 * Another PR is merged with mainline.
