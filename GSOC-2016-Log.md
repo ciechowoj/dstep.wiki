@@ -1,3 +1,9 @@
+**Jun 29**
+* Fixing issues with the `defines` PR and `packages` PR.
+
+**Jun 28**
+* Fixed issue #21. Fixing some problems with my defines PR.
+
 **Jun 27**
 * Fixed #10 and #46 . Hope, there won't be problems with review of those.
 
