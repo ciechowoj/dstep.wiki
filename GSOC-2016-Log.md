@@ -1,3 +1,7 @@
+**Jul 02**
+* Working on defines PR.
+* Did some work to build dstep on windows.
+
 **Jun 30**
 **Jul 01**
 * Still working on the `defines` PR :(.
