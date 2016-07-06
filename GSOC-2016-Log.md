@@ -1,5 +1,6 @@
 **Jul 06**
 * `defines` branch was merged to mainline.
+* Rebased all other branches to new master.
 
 **Jul 05**
 * Implemented type dependent sizeof operator (in macro parser/translator).
