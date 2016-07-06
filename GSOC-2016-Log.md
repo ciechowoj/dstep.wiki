@@ -1,3 +1,13 @@
+**Jul 06**
+* `defines` branch was merged to mainline.
+
+**Jul 05**
+* Implemented type dependent sizeof operator (in macro parser/translator).
+
+**Jul 03**
+**Jul 04**
+* Nothing here.
+
 **Jul 02**
 * Working on defines PR.
 * Did some work to build dstep on windows.
