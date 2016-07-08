@@ -1,3 +1,9 @@
+**Jul 09**
+* Trying to improve handling of header comments. I got stuck on some, I believe, bug in dmd.
+
+**Jul 08**
+* Nothing here.
+
 **Jul 06**
 * `defines` branch was merged to mainline.
 * Rebased all other branches to new master.
