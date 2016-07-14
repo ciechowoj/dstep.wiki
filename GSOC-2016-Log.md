@@ -1,3 +1,12 @@
+**Jul 14**
+**Jul 13**
+* There was no bug, I made stupid mistake in the code. I implemented range that iterates over directives (and unit tests for it) in source file. The next step will be to use that range to get the position of header guard and use that position to decide which comments are header comments.
+
+**Jul 12**
+**Jul 11**
+**Jul 10**
+* Nothing here.
+
 **Jul 09**
 * Trying to improve handling of header comments. I got stuck on some, I believe, bug in dmd.
 
