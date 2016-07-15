@@ -1,3 +1,6 @@
+**Jul 15**
+* I finished the first version of parser for pre-processor directives. The next step would be to integrate it with the rest of code and use it to improve deciding which comments are header comments.
+
 **Jul 14**
 **Jul 13**
 * There was no bug, I made stupid mistake in the code. I implemented range that iterates over directives (and unit tests for it) in source file. The next step will be to use that range to get the position of header guard and use that position to decide which comments are header comments.
