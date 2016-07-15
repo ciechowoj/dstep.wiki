@@ -1,5 +1,5 @@
 **Jul 15**
-* I finished the first version of parser for pre-processor directives. The next step would be to integrate it with the rest of code and use it to improve deciding which comments are header comments.
+* I've finished the first version of parser for pre-processor directives. The next step would be to integrate it with the rest of code and use it to improve deciding which comments are header comments.
 
 **Jul 14**
 **Jul 13**
