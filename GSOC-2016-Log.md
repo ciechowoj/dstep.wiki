@@ -1,3 +1,7 @@
+**Jun 19**
+* Implemented translation of `##` operator.
+* Fixed a few bugs.
+
 **Jul 18**
 **Jul 17**
 * Created partial implementation of parser for conditional directives. Used created parsed to get locations of include guard locations and improve handling of header comments. Created appropriate PR.
