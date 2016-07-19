@@ -1,3 +1,10 @@
+**Jul 18**
+**Jul 17**
+* Created partial implementation of parser for conditional directives. Used created parsed to get locations of include guard locations and improve handling of header comments. Created appropriate PR.
+
+**Jul 16**
+Nothing here.
+
 **Jul 15**
 * I've finished the first version of parser for pre-processor directives. The next step would be to integrate it with the rest of code and use it to improve deciding which comments are header comments.
 
