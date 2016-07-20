@@ -1,3 +1,7 @@
+**Jun 20**
+* Fixed an issue with `##` operator.
+* Did some testing (with mathgl library). There is an open issue on github (#38) with problem coming from mathgl library, I'm working to fix this.
+
 **Jun 19**
 * Implemented translation of `##` operator.
 * Fixed a few bugs.
