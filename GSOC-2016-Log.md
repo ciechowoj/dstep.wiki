@@ -1,3 +1,7 @@
+**Jun 22**
+* Fixed some issues with already requested pulls (there is hope they will be merged soon).
+* I was preparing a PR with libclang tests to add it to dstep test suite.
+
 **Jun 21**
 * Did more testing.
 * Fixed few minor issues with PR's.
