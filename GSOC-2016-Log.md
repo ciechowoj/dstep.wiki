@@ -1,17 +1,17 @@
-**Jun 22**
+**Jul 22**
 * Fixed some issues with already requested pulls (there is hope they will be merged soon).
 * I was preparing a PR with libclang tests to add it to dstep test suite.
 
-**Jun 21**
+**Jul 21**
 * Did more testing.
 * Fixed few minor issues with PR's.
 * The packages PR was partially reviewed, but is seems that it is not good enough in current state. I will need to rethink and improve its implementation.
 
-**Jun 20**
+**Jul 20**
 * Fixed an issue with `##` operator.
 * Did some testing (with mathgl library). There is an open issue on github (#38) with problem coming from mathgl library, I'm working to fix this.
 
-**Jun 19**
+**Jul 19**
 * Implemented translation of `##` operator.
 * Fixed a few bugs.
 
