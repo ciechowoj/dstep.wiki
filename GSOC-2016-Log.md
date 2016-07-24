@@ -1,3 +1,7 @@
+**Jul 24**
+* Improved error reporting from unit tests.
+* Fixed libclang tests on MacOS. Fixing bugs on MacOS through Travis logs isn't the fastest thing in the world ; P
+
 **Jul 23**
 * Fixed some issues with already requested pulls.
 * Pulled a request to add libclang tests to dstep (it still doesn't work (the tests doesn't pass for some reason) on MacOS, I'm working on it) (PR: `clang-c`).
