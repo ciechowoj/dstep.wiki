@@ -1,6 +1,6 @@
 **Jul 23**
 * Fixed some issues with already requested pulls.
-* Pulled a request to add libclang tests to dstep (it still doesn't work to MacOS) (PR: `clang-c`).
+* Pulled a request to add libclang tests to dstep (it still doesn't work (the tests doesn't pass for some reason) on MacOS, I'm working on it) (PR: `clang-c`).
 * Fixed an issue with translation of function pointers.
 * I successfully replaced existing libclang bindings with the translated ones: they seems to work fine.
 * Improved test in `issue_46` PR.
