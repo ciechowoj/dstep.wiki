@@ -1,3 +1,12 @@
+**Jul 27**
+* Added a new PR, which is a fix for issue #56.
+* `packages` PR is merged to mainline : )
+
+**Jul 26**
+**Jul 25**
+* Rebased all of the branches to the new master (someone other (Dicebot) added some improvements to dstep).
+* Done some minor improvements.
+
 **Jul 24**
 * Improved error reporting from unit tests.
 * Fixed libclang tests on MacOS. Fixing bugs on MacOS through Travis logs isn't the fastest thing in the world ; P
