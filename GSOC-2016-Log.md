@@ -1,3 +1,66 @@
+**Jul 29**
+* Fixed issue #38, added another library to dstep-examples.
+* I created a summary of existing github issues.
+```
+#65 Handling advanced pre-processor macros.
+[WIP] Created by me, work in progress.
+
+#59 Shouldn't dstep exit with status code when there is some kind of error?
+[WIP] Created by me, work in progress.
+
+#58 Symbol selection
+[PR] PR is awaiting a review.
+
+#46 Generating code that will not compile
+[PR] PR is waiting to be merged with mainline.
+
+#38 spurious generation of variadic args rather than implicit void ie () argument list
+[PR] PR is awaiting a review.
+
+#34 va_list missing import
+[N/A] Seems like a problem with obsolete libclang.
+
+#32 const attribute is removed from parameter of a function pointer
+[N/A] Not sure if an issue, the problem is in some weird C behavior.
+
+#30 Single space inserted after function names
+[N/A] Not a real issue.
+
+#28 Crashes if fed nonexistent header
+[WIP] Work in progress.
+
+#25 dstep throws exception analysing ruby.h on Arch Linux 64-bit
+[WIP] Work in progress.
+
+#21 wchar_t should be tranlsated to core.stdc.stddef.wchar_t bug
+[PR] PR is awaiting a review.
+
+#20 #define (simplest cases only?)
+[DONE] Seems like already fixed.
+
+#18 tango
+[PR] Will be irrelevant after mering #78 to mainline.
+
+#17 Undefined symbol: clang_getEnumConstantDeclValue when running dstep
+[N/A] Seems like a problem with obsolete libclang or system configuration.
+
+#10 Embedded struct not generated.
+[PR] PR is awaiting a review.
+
+#9 Build procedure on README file may needs update.
+[N/A] Not a real issue.
+
+#8 typedef and anonymous structs enhancement
+[DONE] Seems like already fixed.
+
+#7 Generated content is only "extern(C):".
+[N/A] Not a real issue, I have no idea how to reproduce it.
+
+#3 Option for turning off preprocessor errors (#error) enhancement
+[N/A] Currently not solvable. All solutions I considered are ugly and not perfect. The best would be to have it fixed as a CLI switch for clang/libclang.
+```
+I marked completed issues with [DONE], issues that are being reviewed with [PR] and issues that aren't real issues, are broken, no more relevant or unsolvable (the last one) with [N/A].
+
 **Jul 28**
 * I've been improving library tests for dstep.
 
