@@ -1,3 +1,7 @@
+**Jul 30**
+* Created fix for issues #59 and #28.
+* Created PR with Code Style guidelines for contributors.
+
 **Jul 29**
 * Fixed issue #38, added another library to dstep-examples.
 * I created a summary of existing github issues.
