@@ -1,3 +1,9 @@
+**Aug 01**
+* Rebased the rest of branches to the new master. Maintaining a lot of parallel branches is quite problematic :/. I hope they are accepted soon...
+
+**Jul 31**
+* Nothing here.
+
 **Jul 30**
 * Created fix for issues #59 and #28.
 * Created PR with Code Style guidelines for contributors.
