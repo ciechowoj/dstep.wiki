@@ -1,3 +1,6 @@
+**Aug 02**
+* Fixed #83 and #30.
+
 **Aug 01**
 * Rebased the rest of branches to the new master. Maintaining a lot of parallel branches is quite problematic :/. I hope they are accepted soon...
 
