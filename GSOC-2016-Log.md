@@ -1,3 +1,10 @@
+**Aug 05**
+* Working on bringing dstep to windows. It seems that without replacing dependencies (e.g merging #78) it isn't much possible.
+
+**Aug 04**
+**Aug 03**
+* Fixed some issues with the `issue_46` PR. Updated the other PRs.
+
 **Aug 02**
 * Fixed #83 and #30.
 
