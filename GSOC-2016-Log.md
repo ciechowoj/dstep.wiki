@@ -1,5 +1,6 @@
 **Aug 05**
 * Working on bringing dstep to windows. It seems that without replacing dependencies (e.g merging #78) it isn't much possible.
+* I used Dicebot PR and changed a few details there. dstep compiles but it fails on linking. OPTILINK says libclang.lib is invalid library file :(.
 
 **Aug 04**
 **Aug 03**
