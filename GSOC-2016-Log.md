@@ -1,3 +1,7 @@
+**Aug 07**
+* Rebased the rest of code to the new master.
+* Tried to replace the underlying array type of `TokenRange` back with range-like structure but it doesn't seem viable.
+
 **Aug 06**
 * Pulled a request that fixes building of dstep on Windows.
 * issue_46 is merged with mainline now.
