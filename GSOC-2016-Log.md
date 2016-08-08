@@ -1,3 +1,6 @@
+**Aug 08**
+* PRs #84, #82, #38, #75 made their ways to mainline. It was quite a lot of rebasing.
+
 **Aug 07**
 * Rebased the rest of code to the new master.
 * Tried to replace the underlying array type of `TokenRange` back with range-like structure but it doesn't seem viable.
