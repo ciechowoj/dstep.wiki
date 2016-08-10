@@ -1,3 +1,9 @@
+**Aug 10**
+* Helped to close issue #20.
+
+**Aug 09**
+* Fixed issue #85.
+
 **Aug 08**
 * PRs #84, #82, #38, #75 made their ways to mainline. It was quite a lot of rebasing.
 
