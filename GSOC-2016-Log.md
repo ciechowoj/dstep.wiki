@@ -1,3 +1,6 @@
+**Aug 11**
+* Created appveyor.yml script, made sure that tests are passing on windows (on AppVeyor).
+
 **Aug 10**
 * Helped to close issue #20.
 
