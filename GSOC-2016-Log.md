@@ -1,5 +1,5 @@
 **Aug 15**
-* Rebases windows branch to chages made by dicebot.
+* Rebased windows branch to chages made by dicebot.
 * Fixed linux and macos tests in windows branch.
 * Been working on fixing test runner for windows.
 
