@@ -1,3 +1,15 @@
+**Aug 15**
+* Rebases windows branch to chages made by dicebot.
+* Fixed linux and macos tests in windows branch.
+* Been working on fixing test runner for windows.
+
+**Aug 14**
+**Aug 13**
+* Nothing here.
+
+**Aug 12**
+* Tried to fix Tango for win x64 but it doesn't seem like viable solution for dependencies problem.
+
 **Aug 11**
 * Created appveyor.yml script, made sure that tests are passing on windows (on AppVeyor).
 
