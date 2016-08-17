@@ -1,3 +1,7 @@
+**Aug 17**
+**Aug 16**
+* Working on improving windows support.
+
 **Aug 15**
 * Rebased windows branch to chages made by dicebot.
 * Fixed linux and macos tests in windows branch.
