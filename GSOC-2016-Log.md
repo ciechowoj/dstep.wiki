@@ -1,3 +1,6 @@
+**Aug 18**
+* CI tests are passing for both win32 and win64...
+
 **Aug 17**
 **Aug 16**
 * Working on improving windows support.
