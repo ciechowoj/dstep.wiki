@@ -1,3 +1,10 @@
+**Aug 21**
+**Aug 20**
+* Fixed the rest of issues with Windows port (actually with CI scripts).
+
+**Aug 19**
+* Nothing here.
+
 **Aug 18**
 * CI tests are passing for both win32 and win64...
 
